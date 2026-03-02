@@ -64,9 +64,13 @@ function unitMatches(presentingUnit, unitFilter) {
   if (!unitFilter || unitFilter === 'all') return true;
   var aliases = UNIT_GROUPS[unitFilter];
   if (!aliases) return false;
-  var pu = presentingUnit.toUpperCase();
-  for (var i = 0; i < aliases.length; i++) {
-    if (pu.indexOf(aliases[i].toUpperCase()) >= 0) return true;
+  // Split compound presenting units (e.g. "General Surgery I/Neurosurgery II/Urology III")
+  var parts = presentingUnit.split('/');
+  for (var i = 0; i < parts.length; i++) {
+    var part = parts[i].trim().toUpperCase();
+    for (var j = 0; j < aliases.length; j++) {
+      if (part === aliases[j].toUpperCase()) return true;
+    }
   }
   return false;
 }

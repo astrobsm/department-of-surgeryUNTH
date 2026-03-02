@@ -6,7 +6,7 @@ const ACADEMIC_DATA = [
     "date": "12/01/2026",
     "time": "7:30AM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -22,7 +22,7 @@ const ACADEMIC_DATA = [
     "date": "15/01/2026",
     "time": "8:30AM",
     "program": "Morbidity/Mortality Meeting",
-    "presentingUnit": "CTU I/NEURO II/GEN SURG I",
+    "presentingUnit": "Cardiothoracic Surgery I/Neurosurgery II/General Surgery I",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -30,7 +30,7 @@ const ACADEMIC_DATA = [
     "date": "16/01/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -38,7 +38,7 @@ const ACADEMIC_DATA = [
     "date": "19/01/2026",
     "time": "7:30AM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -62,7 +62,7 @@ const ACADEMIC_DATA = [
     "date": "22/01/2026",
     "time": "8:30AM",
     "program": "Morbidity/Mortality Meeting",
-    "presentingUnit": "GEN SURG I/PAED II/URO II",
+    "presentingUnit": "General Surgery I/Paediatric Surgery II/Urology II",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -70,7 +70,7 @@ const ACADEMIC_DATA = [
     "date": "23/01/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -78,7 +78,7 @@ const ACADEMIC_DATA = [
     "date": "26/01/2026",
     "time": "7:00PM",
     "program": "Journal Club (Neurosurgery)",
-    "presentingUnit": "Residents",
+    "presentingUnit": "All Residents",
     "coordinators": "Dr Iloabachie"
   },
   {
@@ -94,7 +94,7 @@ const ACADEMIC_DATA = [
     "date": "29/01/2026",
     "time": "8:30AM",
     "program": "Morbidity/Mortality Meeting",
-    "presentingUnit": "NEURO II/URO III/CTU I",
+    "presentingUnit": "Neurosurgery II/Urology III/Cardiothoracic Surgery I",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -102,7 +102,7 @@ const ACADEMIC_DATA = [
     "date": "30/01/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -110,7 +110,7 @@ const ACADEMIC_DATA = [
     "date": "02/02/2026",
     "time": "7:30AM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Dr Iloabachie"
   },
   {
@@ -134,7 +134,7 @@ const ACADEMIC_DATA = [
     "date": "05/02/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "NEURO III/URO I/PLASTIC I",
+    "presentingUnit": "Neurosurgery III/Urology I/Plastic Surgery I",
     "coordinators": "Drs Ezomike/Enemuo"
   },
   {
@@ -142,7 +142,7 @@ const ACADEMIC_DATA = [
     "date": "06/02/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -150,7 +150,7 @@ const ACADEMIC_DATA = [
     "date": "09/02/2026",
     "time": "7:30AM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -158,7 +158,7 @@ const ACADEMIC_DATA = [
     "date": "11/02/2026",
     "time": "8:30AM",
     "program": "Clinical Conference",
-    "presentingUnit": "Pediatric Surgery I",
+    "presentingUnit": "Paediatric Surgery I",
     "coordinators": "Dr Ikpegbu"
   },
   {
@@ -166,7 +166,7 @@ const ACADEMIC_DATA = [
     "date": "12/02/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "GEN SURG IV/PLASTIC II/NEURO I",
+    "presentingUnit": "General Surgery IV/Plastic Surgery II/Neurosurgery I",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -174,7 +174,7 @@ const ACADEMIC_DATA = [
     "date": "13/02/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -182,7 +182,7 @@ const ACADEMIC_DATA = [
     "date": "16/02/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -206,7 +206,7 @@ const ACADEMIC_DATA = [
     "date": "19/02/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "NEURO IV/PAED I/GEN SURG III",
+    "presentingUnit": "Neurosurgery IV/Paediatric Surgery I/General Surgery III",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -214,7 +214,7 @@ const ACADEMIC_DATA = [
     "date": "20/02/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -222,7 +222,7 @@ const ACADEMIC_DATA = [
     "date": "23/02/2026",
     "time": "7:30AM",
     "program": "Journal Club (Orthopaedics)",
-    "presentingUnit": "Residents",
+    "presentingUnit": "All Residents",
     "coordinators": "Dr Iloabachie"
   },
   {
@@ -238,7 +238,7 @@ const ACADEMIC_DATA = [
     "date": "26/02/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "Urology I/CTU III/GEN SURG II",
+    "presentingUnit": "Urology I/Cardiothoracic Surgery III/General Surgery II",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -246,7 +246,7 @@ const ACADEMIC_DATA = [
     "date": "27/02/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -254,7 +254,7 @@ const ACADEMIC_DATA = [
     "date": "02/03/2026",
     "time": "7:30AM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -278,7 +278,7 @@ const ACADEMIC_DATA = [
     "date": "05/03/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "PLASTIC I/GEN SURG II/CTU II",
+    "presentingUnit": "Plastic Surgery I/General Surgery II/Cardiothoracic Surgery II",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -286,7 +286,7 @@ const ACADEMIC_DATA = [
     "date": "06/03/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -294,7 +294,7 @@ const ACADEMIC_DATA = [
     "date": "09/03/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -310,7 +310,7 @@ const ACADEMIC_DATA = [
     "date": "12/03/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "CTU II/PAED II/URO II",
+    "presentingUnit": "Cardiothoracic Surgery II/Paediatric Surgery II/Urology II",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -318,7 +318,7 @@ const ACADEMIC_DATA = [
     "date": "13/03/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -326,7 +326,7 @@ const ACADEMIC_DATA = [
     "date": "16/03/2026",
     "time": "7:30AM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -350,7 +350,7 @@ const ACADEMIC_DATA = [
     "date": "19/03/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "URO III/GEN SURG III/NEURO IV",
+    "presentingUnit": "Urology III/General Surgery III/Neurosurgery IV",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -358,7 +358,7 @@ const ACADEMIC_DATA = [
     "date": "20/03/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -366,7 +366,7 @@ const ACADEMIC_DATA = [
     "date": "23/03/2026",
     "time": "7:00PM",
     "program": "Journal Club (Paediatric Surgery)",
-    "presentingUnit": "Residents",
+    "presentingUnit": "All Residents",
     "coordinators": "Dr Iloabachie"
   },
   {
@@ -382,7 +382,7 @@ const ACADEMIC_DATA = [
     "date": "26/03/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "NEURO II/GEN SURG I/URO III",
+    "presentingUnit": "Neurosurgery II/General Surgery I/Urology III",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -414,7 +414,7 @@ const ACADEMIC_DATA = [
     "date": "02/04/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "PAED II/NEURO III/GEN SURG III",
+    "presentingUnit": "Paediatric Surgery II/Neurosurgery III/General Surgery III",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -422,7 +422,7 @@ const ACADEMIC_DATA = [
     "date": "03/04/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -430,7 +430,7 @@ const ACADEMIC_DATA = [
     "date": "06/04/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -454,7 +454,7 @@ const ACADEMIC_DATA = [
     "date": "09/04/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "URO II/GEN SURG IV/NEURO II",
+    "presentingUnit": "Urology II/General Surgery IV/Neurosurgery II",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -462,7 +462,7 @@ const ACADEMIC_DATA = [
     "date": "10/04/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -470,7 +470,7 @@ const ACADEMIC_DATA = [
     "date": "13/04/2026",
     "time": "7:30AM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -486,7 +486,7 @@ const ACADEMIC_DATA = [
     "date": "16/04/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "URO I/PLASTIC II/CTU III",
+    "presentingUnit": "Urology I/Plastic Surgery II/Cardiothoracic Surgery III",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -494,7 +494,7 @@ const ACADEMIC_DATA = [
     "date": "17/04/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -502,7 +502,7 @@ const ACADEMIC_DATA = [
     "date": "20/04/2026",
     "time": "7:00PM",
     "program": "Journal Club (Plastic Surgery)",
-    "presentingUnit": "Residents",
+    "presentingUnit": "All Residents",
     "coordinators": "Dr Iloabachie"
   },
   {
@@ -526,7 +526,7 @@ const ACADEMIC_DATA = [
     "date": "23/04/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "PLASTIC II/NEURO IV/GEN SURG IV",
+    "presentingUnit": "Plastic Surgery II/Neurosurgery IV/General Surgery IV",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -534,7 +534,7 @@ const ACADEMIC_DATA = [
     "date": "24/04/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -542,7 +542,7 @@ const ACADEMIC_DATA = [
     "date": "27/04/2026",
     "time": "7:30AM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -558,7 +558,7 @@ const ACADEMIC_DATA = [
     "date": "30/04/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "GEN SURG I/PAED I/URO I",
+    "presentingUnit": "General Surgery I/Paediatric Surgery I/Urology I",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -566,7 +566,7 @@ const ACADEMIC_DATA = [
     "date": "01/05/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -574,7 +574,7 @@ const ACADEMIC_DATA = [
     "date": "04/05/2026",
     "time": "7:30AM",
     "program": "Part 1 Exclusive",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -590,7 +590,7 @@ const ACADEMIC_DATA = [
     "date": "07/05/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "PAED II/GEN SURG II/NEURO III",
+    "presentingUnit": "Paediatric Surgery II/General Surgery II/Neurosurgery III",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -598,7 +598,7 @@ const ACADEMIC_DATA = [
     "date": "08/05/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -606,7 +606,7 @@ const ACADEMIC_DATA = [
     "date": "11/05/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -630,7 +630,7 @@ const ACADEMIC_DATA = [
     "date": "14/05/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "Urology III/NEURO II/GEN SURG IV",
+    "presentingUnit": "Urology III/Neurosurgery II/General Surgery IV",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -638,7 +638,7 @@ const ACADEMIC_DATA = [
     "date": "15/05/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -646,7 +646,7 @@ const ACADEMIC_DATA = [
     "date": "18/05/2026",
     "time": "7:30AM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -662,7 +662,7 @@ const ACADEMIC_DATA = [
     "date": "21/05/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "CTU III/PLASTIC/Urology III",
+    "presentingUnit": "Cardiothoracic Surgery III/Plastic Surgery/Urology III",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -670,7 +670,7 @@ const ACADEMIC_DATA = [
     "date": "22/05/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -678,7 +678,7 @@ const ACADEMIC_DATA = [
     "date": "25/05/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -702,7 +702,7 @@ const ACADEMIC_DATA = [
     "date": "28/05/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "GEN SURG II/CTU II/GEN SURG III",
+    "presentingUnit": "General Surgery II/Cardiothoracic Surgery II/General Surgery III",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -710,7 +710,7 @@ const ACADEMIC_DATA = [
     "date": "29/05/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -718,7 +718,7 @@ const ACADEMIC_DATA = [
     "date": "01/06/2026",
     "time": "7:00PM",
     "program": "Journal Club (Urology)",
-    "presentingUnit": "Residents",
+    "presentingUnit": "All Residents",
     "coordinators": "Dr Iloabachie"
   },
   {
@@ -726,7 +726,7 @@ const ACADEMIC_DATA = [
     "date": "03/06/2026",
     "time": "8:30AM",
     "program": "Clinical Conference",
-    "presentingUnit": "Pediatric Surgery I",
+    "presentingUnit": "Paediatric Surgery I",
     "coordinators": "Dr Ikpegbu"
   },
   {
@@ -734,7 +734,7 @@ const ACADEMIC_DATA = [
     "date": "04/06/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "CTU I/URO III/NEURO IV",
+    "presentingUnit": "Cardiothoracic Surgery I/Urology III/Neurosurgery IV",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -742,7 +742,7 @@ const ACADEMIC_DATA = [
     "date": "05/06/2026",
     "time": "7:30AM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -750,7 +750,7 @@ const ACADEMIC_DATA = [
     "date": "08/06/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -766,7 +766,7 @@ const ACADEMIC_DATA = [
     "date": "11/06/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "GEN SURG III/URO II/GEN SURG I",
+    "presentingUnit": "General Surgery III/Urology II/General Surgery I",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -774,7 +774,7 @@ const ACADEMIC_DATA = [
     "date": "12/06/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -782,7 +782,7 @@ const ACADEMIC_DATA = [
     "date": "15/06/2026",
     "time": "9:00AM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/ Mbadiwe"
   },
   {
@@ -806,7 +806,7 @@ const ACADEMIC_DATA = [
     "date": "18/06/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "GEN SURG I/PAED II/URO I",
+    "presentingUnit": "General Surgery I/Paediatric Surgery II/Urology I",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -814,7 +814,7 @@ const ACADEMIC_DATA = [
     "date": "19/06/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -822,7 +822,7 @@ const ACADEMIC_DATA = [
     "date": "22/06/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -838,7 +838,7 @@ const ACADEMIC_DATA = [
     "date": "25/06/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "NEURO III/URO II/CTU I",
+    "presentingUnit": "Neurosurgery III/Urology II/Cardiothoracic Surgery I",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -846,7 +846,7 @@ const ACADEMIC_DATA = [
     "date": "26/06/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -854,7 +854,7 @@ const ACADEMIC_DATA = [
     "date": "29/06/2026",
     "time": "7:30AM",
     "program": "Journal Club (Cardiothoracic Surgery)",
-    "presentingUnit": "Residents",
+    "presentingUnit": "All Residents",
     "coordinators": "Dr Iloabachie"
   },
   {
@@ -862,7 +862,7 @@ const ACADEMIC_DATA = [
     "date": "30/06/2026",
     "time": "8:00AM",
     "program": "Surgery/Radiology Meeting",
-    "presentingUnit": "CTU III",
+    "presentingUnit": "Cardiothoracic Surgery III",
     "coordinators": "Drs Echetabu/Ede/Nnadi"
   },
   {
@@ -878,7 +878,7 @@ const ACADEMIC_DATA = [
     "date": "02/07/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "NEURO I/URO I/PLASTIC I",
+    "presentingUnit": "Neurosurgery I/Urology I/Plastic Surgery I",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -886,7 +886,7 @@ const ACADEMIC_DATA = [
     "date": "03/07/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -894,7 +894,7 @@ const ACADEMIC_DATA = [
     "date": "06/07/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -910,7 +910,7 @@ const ACADEMIC_DATA = [
     "date": "09/07/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "GEN SURG IV/Urology III/NEURO I",
+    "presentingUnit": "General Surgery IV/Urology III/Neurosurgery I",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -918,7 +918,7 @@ const ACADEMIC_DATA = [
     "date": "10/07/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -926,7 +926,7 @@ const ACADEMIC_DATA = [
     "date": "13/07/2026",
     "time": "7:30AM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -942,7 +942,7 @@ const ACADEMIC_DATA = [
     "date": "15/07/2026",
     "time": "8:30AM",
     "program": "Clinical Conference",
-    "presentingUnit": "Pediatric Surgery II",
+    "presentingUnit": "Paediatric Surgery II",
     "coordinators": "Dr Mbadiwe"
   },
   {
@@ -950,7 +950,7 @@ const ACADEMIC_DATA = [
     "date": "16/07/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "NEURO IV/PAED I/PLASTIC II",
+    "presentingUnit": "Neurosurgery IV/Paediatric Surgery I/Plastic Surgery II",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -958,7 +958,7 @@ const ACADEMIC_DATA = [
     "date": "17/07/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe /Mbadiwe"
   },
   {
@@ -966,7 +966,7 @@ const ACADEMIC_DATA = [
     "date": "20/07/2026",
     "time": "7:30AM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -974,7 +974,7 @@ const ACADEMIC_DATA = [
     "date": "22/07/2026",
     "time": "8:30AM",
     "program": "Clinical Conference",
-    "presentingUnit": "PLASTIC II",
+    "presentingUnit": "Plastic Surgery II",
     "coordinators": "Dr Nnadi"
   },
   {
@@ -982,7 +982,7 @@ const ACADEMIC_DATA = [
     "date": "23/07/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "GEN SURG III/CTU III/GEN SURG II",
+    "presentingUnit": "General Surgery III/Cardiothoracic Surgery III/General Surgery II",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -990,7 +990,7 @@ const ACADEMIC_DATA = [
     "date": "24/07/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -998,7 +998,7 @@ const ACADEMIC_DATA = [
     "date": "27/07/2026",
     "time": "7:00PM",
     "program": "Journal Club (General Surgery)",
-    "presentingUnit": "Residents",
+    "presentingUnit": "All Residents",
     "coordinators": "Dr Iloabachie"
   },
   {
@@ -1022,7 +1022,7 @@ const ACADEMIC_DATA = [
     "date": "30/07/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "PLASTIC I/GEN SURG II/CTU II",
+    "presentingUnit": "Plastic Surgery I/General Surgery II/Cardiothoracic Surgery II",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -1030,7 +1030,7 @@ const ACADEMIC_DATA = [
     "date": "31/07/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1038,7 +1038,7 @@ const ACADEMIC_DATA = [
     "date": "03/08/2026",
     "time": "7:30AM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1054,7 +1054,7 @@ const ACADEMIC_DATA = [
     "date": "06/08/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "CTU II/Neurosurgery I/URO II",
+    "presentingUnit": "Cardiothoracic Surgery II/Neurosurgery I/Urology II",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -1062,7 +1062,7 @@ const ACADEMIC_DATA = [
     "date": "07/08/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1070,7 +1070,7 @@ const ACADEMIC_DATA = [
     "date": "10/08/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1094,7 +1094,7 @@ const ACADEMIC_DATA = [
     "date": "13/08/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "URO III/GEN SURG III/NEURO II",
+    "presentingUnit": "Urology III/General Surgery III/Neurosurgery II",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -1102,7 +1102,7 @@ const ACADEMIC_DATA = [
     "date": "14/08/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1110,7 +1110,7 @@ const ACADEMIC_DATA = [
     "date": "17/08/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/ Mbadiwe"
   },
   {
@@ -1126,7 +1126,7 @@ const ACADEMIC_DATA = [
     "date": "20/08/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "CTU I/NEURO II/PLASTIC II",
+    "presentingUnit": "Cardiothoracic Surgery I/Neurosurgery II/Plastic Surgery II",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -1134,7 +1134,7 @@ const ACADEMIC_DATA = [
     "date": "21/08/2026",
     "time": "7:30AM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1142,7 +1142,7 @@ const ACADEMIC_DATA = [
     "date": "24/08/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1166,7 +1166,7 @@ const ACADEMIC_DATA = [
     "date": "27/08/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "PAED II/NEURO III/GEN SURG III",
+    "presentingUnit": "Paediatric Surgery II/Neurosurgery III/General Surgery III",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -1174,7 +1174,7 @@ const ACADEMIC_DATA = [
     "date": "28/08/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/ Mbadiwe"
   },
   {
@@ -1182,7 +1182,7 @@ const ACADEMIC_DATA = [
     "date": "31/08/2026",
     "time": "7:30AM",
     "program": "Journal Club (Neurosurgery)",
-    "presentingUnit": "Residents",
+    "presentingUnit": "All Residents",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1198,7 +1198,7 @@ const ACADEMIC_DATA = [
     "date": "03/09/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "URO II/GEN SURG IV/URO III",
+    "presentingUnit": "Urology II/General Surgery IV/Urology III",
     "coordinators": "Drs Ezomike/Enemuo"
   },
   {
@@ -1206,7 +1206,7 @@ const ACADEMIC_DATA = [
     "date": "04/09/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1214,7 +1214,7 @@ const ACADEMIC_DATA = [
     "date": "07/09/2026",
     "time": "7:30AM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1230,7 +1230,7 @@ const ACADEMIC_DATA = [
     "date": "10/09/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "URO I/NEURO I/CTU III",
+    "presentingUnit": "Urology I/Neurosurgery I/Cardiothoracic Surgery III",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -1238,7 +1238,7 @@ const ACADEMIC_DATA = [
     "date": "11/09/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1246,7 +1246,7 @@ const ACADEMIC_DATA = [
     "date": "14/09/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1270,7 +1270,7 @@ const ACADEMIC_DATA = [
     "date": "17/09/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "PLASTIC I/NEURO IV/GEN SURG I",
+    "presentingUnit": "Plastic Surgery I/Neurosurgery IV/General Surgery I",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -1278,7 +1278,7 @@ const ACADEMIC_DATA = [
     "date": "18/09/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1286,7 +1286,7 @@ const ACADEMIC_DATA = [
     "date": "21/09/2026",
     "time": "7:30AM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1302,7 +1302,7 @@ const ACADEMIC_DATA = [
     "date": "24/09/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "PAED I/CTU II/NEURO III",
+    "presentingUnit": "Paediatric Surgery I/Cardiothoracic Surgery II/Neurosurgery III",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -1310,7 +1310,7 @@ const ACADEMIC_DATA = [
     "date": "25/09/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1318,7 +1318,7 @@ const ACADEMIC_DATA = [
     "date": "28/09/2026",
     "time": "7:30AM",
     "program": "Journal Club (Orthopaedics)",
-    "presentingUnit": "Residents",
+    "presentingUnit": "All Residents",
     "coordinators": "Dr Iloabachie"
   },
   {
@@ -1342,7 +1342,7 @@ const ACADEMIC_DATA = [
     "date": "01/10/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "CTU III/PLASTIC I/GEN SURG IV",
+    "presentingUnit": "Cardiothoracic Surgery III/Plastic Surgery I/General Surgery IV",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -1350,7 +1350,7 @@ const ACADEMIC_DATA = [
     "date": "02/10/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1358,7 +1358,7 @@ const ACADEMIC_DATA = [
     "date": "05/10/2026",
     "time": "7:30AM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1374,7 +1374,7 @@ const ACADEMIC_DATA = [
     "date": "08/10/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "GEN SURG II/CTU II/NEURO IV",
+    "presentingUnit": "General Surgery II/Cardiothoracic Surgery II/Neurosurgery IV",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -1382,7 +1382,7 @@ const ACADEMIC_DATA = [
     "date": "09/10/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1390,7 +1390,7 @@ const ACADEMIC_DATA = [
     "date": "12/10/2026",
     "time": "7:30AM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1414,7 +1414,7 @@ const ACADEMIC_DATA = [
     "date": "15/10/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "NEURO I/URO III/GEN SURG I",
+    "presentingUnit": "Neurosurgery I/Urology III/General Surgery I",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -1422,7 +1422,7 @@ const ACADEMIC_DATA = [
     "date": "16/10/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1430,7 +1430,7 @@ const ACADEMIC_DATA = [
     "date": "19/10/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1446,7 +1446,7 @@ const ACADEMIC_DATA = [
     "date": "22/10/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "GEN SURG III/CTU I/URO I",
+    "presentingUnit": "General Surgery III/Cardiothoracic Surgery I/Urology I",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -1454,7 +1454,7 @@ const ACADEMIC_DATA = [
     "date": "23/10/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1462,7 +1462,7 @@ const ACADEMIC_DATA = [
     "date": "26/10/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1486,7 +1486,7 @@ const ACADEMIC_DATA = [
     "date": "29/10/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "NEURO II/GEN SURG I/CTU I",
+    "presentingUnit": "Neurosurgery II/General Surgery I/Cardiothoracic Surgery I",
     "coordinators": "Prof Ezomike /Dr Enemuo"
   },
   {
@@ -1494,7 +1494,7 @@ const ACADEMIC_DATA = [
     "date": "30/10/2026",
     "time": "7:30AM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1502,7 +1502,7 @@ const ACADEMIC_DATA = [
     "date": "02/11/2026",
     "time": "7:00PM",
     "program": "Journal Club (Paediatric Surgery)",
-    "presentingUnit": "Residents",
+    "presentingUnit": "All Residents",
     "coordinators": "Dr Iloabachie"
   },
   {
@@ -1518,7 +1518,7 @@ const ACADEMIC_DATA = [
     "date": "05/11/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "NEURO III/URO II/GEN SURG IV",
+    "presentingUnit": "Neurosurgery III/Urology II/General Surgery IV",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -1526,7 +1526,7 @@ const ACADEMIC_DATA = [
     "date": "06/11/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1534,7 +1534,7 @@ const ACADEMIC_DATA = [
     "date": "09/11/2026",
     "time": "7:30AM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1558,7 +1558,7 @@ const ACADEMIC_DATA = [
     "date": "12/11/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "PLASTIC I/URO I/NEURO I",
+    "presentingUnit": "Plastic Surgery I/Urology I/Neurosurgery I",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -1566,7 +1566,7 @@ const ACADEMIC_DATA = [
     "date": "13/11/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1574,7 +1574,7 @@ const ACADEMIC_DATA = [
     "date": "16/11/2026",
     "time": "7:30AM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1590,7 +1590,7 @@ const ACADEMIC_DATA = [
     "date": "19/11/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "GEN SURG IV/PAED II/PLASTIC I",
+    "presentingUnit": "General Surgery IV/Paediatric Surgery II/Plastic Surgery I",
     "coordinators": "Drs Ezomike/Enemuo"
   },
   {
@@ -1598,7 +1598,7 @@ const ACADEMIC_DATA = [
     "date": "20/11/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1606,7 +1606,7 @@ const ACADEMIC_DATA = [
     "date": "23/11/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1630,7 +1630,7 @@ const ACADEMIC_DATA = [
     "date": "26/11/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "NEURO IV/PAED I/GEN SURG II",
+    "presentingUnit": "Neurosurgery IV/Paediatric Surgery I/General Surgery II",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -1638,7 +1638,7 @@ const ACADEMIC_DATA = [
     "date": "27/11/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1646,7 +1646,7 @@ const ACADEMIC_DATA = [
     "date": "30/11/2026",
     "time": "7:30AM",
     "program": "Journal Club (Plastic Surgery)",
-    "presentingUnit": "Residents",
+    "presentingUnit": "All Residents",
     "coordinators": "Dr Iloabachie"
   },
   {
@@ -1662,7 +1662,7 @@ const ACADEMIC_DATA = [
     "date": "03/12/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "NEURO I/CTU III/URO II",
+    "presentingUnit": "Neurosurgery I/Cardiothoracic Surgery III/Urology II",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -1670,7 +1670,7 @@ const ACADEMIC_DATA = [
     "date": "04/12/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1678,7 +1678,7 @@ const ACADEMIC_DATA = [
     "date": "07/12/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive2",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   },
   {
@@ -1694,7 +1694,7 @@ const ACADEMIC_DATA = [
     "date": "10/12/2026",
     "time": "8:30AM",
     "program": "MMM3/VTE Audit Meeting",
-    "presentingUnit": "PLASTIC I/GEN SURG II/CTU II",
+    "presentingUnit": "Plastic Surgery I/General Surgery II/Cardiothoracic Surgery II",
     "coordinators": "Prof Ezomike/Dr Enemuo"
   },
   {
@@ -1702,19 +1702,32 @@ const ACADEMIC_DATA = [
     "date": "11/12/2026",
     "time": "7:00PM",
     "program": "Part 1 Exclusive1",
-    "presentingUnit": "Part 1 Residents",
+    "presentingUnit": "Part 1 RESIDENTS",
     "coordinators": "Drs Dilibe/Mbadiwe"
   }
 ];
 
 const UNIT_GROUPS = {
-  "General Surgery": ["General Surgery I", "General Surgery II", "General Surgery III", "General Surgery IV", "GEN SURG I", "GEN SURG II", "GEN SURG III", "GEN SURG IV", "Gen Surg"],
-  "Neurosurgery": ["Neurosurgery I", "Neurosurgery II", "Neurosurgery III", "Neurosurgery IV", "NEURO I", "NEURO II", "NEURO III", "NEURO IV", "Neuro"],
-  "Urology": ["Urology I", "Urology II", "Urology III", "URO I", "URO II", "URO III"],
-  "Cardiothoracic Surgery": ["Cardiothoracic Surgery I", "Cardiothoracic Surgery II", "Cardiothoracic Surgery III", "Cardiothoracic Surgery Unit III", "CTU I", "CTU II", "CTU III"],
-  "Paediatric Surgery": ["Paediatric Surgery I", "Paediatric Surgery II", "Pediatric Surgery I", "Pediatric Surgery II", "PAED I", "PAED II"],
-  "Plastic Surgery": ["Plastic Surgery I", "Plastic Surgery II", "PLASTIC I", "PLASTIC II", "Plastic Surgery"],
-  "Part 1 Residents": ["Part 1 Residents"]
+  "Part 1 RESIDENTS": ["Part 1 RESIDENTS"],
+  "All Residents": ["All Residents"],
+  "General Surgery I": ["General Surgery I"],
+  "General Surgery II": ["General Surgery II"],
+  "General Surgery III": ["General Surgery III"],
+  "General Surgery IV": ["General Surgery IV"],
+  "Neurosurgery I": ["Neurosurgery I"],
+  "Neurosurgery II": ["Neurosurgery II"],
+  "Neurosurgery III": ["Neurosurgery III"],
+  "Neurosurgery IV": ["Neurosurgery IV"],
+  "Cardiothoracic Surgery I": ["Cardiothoracic Surgery I"],
+  "Cardiothoracic Surgery II": ["Cardiothoracic Surgery II"],
+  "Cardiothoracic Surgery III": ["Cardiothoracic Surgery III"],
+  "Urology I": ["Urology I"],
+  "Urology II": ["Urology II"],
+  "Urology III": ["Urology III"],
+  "Plastic Surgery I": ["Plastic Surgery I"],
+  "Plastic Surgery II": ["Plastic Surgery II"],
+  "Paediatric Surgery I": ["Paediatric Surgery I"],
+  "Paediatric Surgery II": ["Paediatric Surgery II"]
 };
 
 const ALL_COORDINATORS = [
