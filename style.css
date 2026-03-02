@@ -646,3 +646,364 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: var(--text-light);
 }
+
+/* ===== ADMIN SECTION ===== */
+
+/* Login Gate */
+.admin-login-section {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 32px 20px;
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+.admin-lock-icon {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.admin-login-section h3 {
+  font-size: 18px;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.admin-login-section p {
+  font-size: 13px;
+  color: var(--text-light);
+  margin-bottom: 16px;
+}
+
+.admin-login-form {
+  display: flex;
+  gap: 8px;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+.admin-login-form input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  font-size: 14px;
+  background: var(--bg);
+  text-align: center;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.admin-login-form input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+/* Admin Buttons */
+.admin-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.admin-btn-primary {
+  background: var(--primary);
+  color: var(--white);
+}
+
+.admin-btn-primary:hover {
+  background: var(--primary-light);
+}
+
+.admin-btn-gold {
+  background: var(--gold);
+  color: var(--primary-dark);
+}
+
+.admin-btn-gold:hover {
+  background: var(--gold-light);
+}
+
+.admin-btn-confirm {
+  background: #2e7d32;
+  color: var(--white);
+}
+
+.admin-btn-confirm:hover {
+  background: #388e3c;
+}
+
+.admin-btn-cancel {
+  background: var(--bg);
+  color: var(--text-light);
+  border: 2px solid var(--border);
+}
+
+.admin-btn-cancel:hover {
+  background: var(--border);
+}
+
+.admin-btn-danger {
+  background: #c62828;
+  color: var(--white);
+}
+
+.admin-btn-danger:hover {
+  background: #d32f2f;
+}
+
+.admin-btn-small {
+  padding: 6px 12px;
+  font-size: 11px;
+  background: rgba(0,100,0,0.1);
+  color: var(--primary);
+}
+
+.admin-btn-small:hover {
+  background: rgba(0,100,0,0.2);
+}
+
+.admin-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Admin Error */
+.admin-error {
+  color: #c62828;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: #fce4ec;
+  border-radius: 8px;
+}
+
+/* Admin Header Bar */
+.admin-header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.admin-header-bar h3 {
+  font-size: 18px;
+  color: var(--primary);
+}
+
+/* Admin Info Card */
+.admin-info-card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  box-shadow: var(--shadow);
+  margin-bottom: 16px;
+  border-left: 4px solid var(--primary);
+}
+
+.admin-info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  font-size: 13px;
+}
+
+.admin-info-row + .admin-info-row {
+  border-top: 1px solid var(--bg);
+}
+
+.admin-info-label {
+  color: var(--text-light);
+  font-weight: 600;
+}
+
+.admin-info-value {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+/* Admin Steps */
+.admin-step {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow);
+  margin-bottom: 16px;
+}
+
+.admin-step-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.admin-step-number {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.admin-step-desc {
+  font-size: 13px;
+  color: var(--text-light);
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+/* Upload Drop Zone */
+.admin-upload-area {
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 28px 16px;
+  text-align: center;
+  transition: all 0.2s;
+  background: var(--bg);
+}
+
+.admin-upload-area.dragover {
+  border-color: var(--primary);
+  background: rgba(0,100,0,0.05);
+}
+
+.admin-upload-icon {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.admin-upload-area p {
+  font-size: 13px;
+  color: var(--text-light);
+  margin-bottom: 4px;
+}
+
+.admin-upload-or {
+  font-size: 11px;
+  color: var(--border);
+  margin: 8px 0 !important;
+}
+
+.admin-file-label {
+  cursor: pointer;
+}
+
+/* Preview Card */
+.admin-preview-card {
+  background: var(--bg);
+  border-radius: 8px;
+  padding: 14px;
+  margin-bottom: 12px;
+}
+
+.admin-preview-stat {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  font-size: 13px;
+}
+
+.admin-preview-stat-label {
+  color: var(--text-light);
+}
+
+.admin-preview-stat-value {
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.admin-preview-sample {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+
+.admin-preview-sample h4 {
+  font-size: 12px;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+
+.admin-preview-entry {
+  font-size: 12px;
+  padding: 4px 0;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  color: var(--text);
+}
+
+.admin-preview-entry:last-child {
+  border-bottom: none;
+}
+
+.admin-action-row {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+/* Status Messages */
+.admin-status-success {
+  background: #e8f5e9;
+  color: #2e7d32;
+  padding: 16px;
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  box-shadow: var(--shadow);
+  margin-bottom: 16px;
+}
+
+.admin-status-error {
+  background: #fce4ec;
+  color: #c62828;
+  padding: 16px;
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  box-shadow: var(--shadow);
+  margin-bottom: 16px;
+}
+
+/* Reset Section */
+.admin-reset-section {
+  border: 2px dashed #ef9a9a;
+  background: #fff5f5;
+}
+
+/* Responsive tweaks for admin */
+@media (max-width: 380px) {
+  .admin-login-form {
+    flex-direction: column;
+  }
+  
+  .admin-action-row {
+    flex-direction: column;
+  }
+  
+  .admin-action-row .admin-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

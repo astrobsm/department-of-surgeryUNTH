@@ -1,6 +1,7 @@
 // UNTH Department of Surgery - Academic Program 2026
 // Auto-generated from PDF data with OCR corrections applied
-const ACADEMIC_DATA = [
+// DEFAULT_ACADEMIC_DATA is the built-in fallback; ACADEMIC_DATA is the active working copy.
+const DEFAULT_ACADEMIC_DATA = [
   {
     "day": "Monday",
     "date": "12/01/2026",
@@ -1707,7 +1708,10 @@ const ACADEMIC_DATA = [
   }
 ];
 
-const UNIT_GROUPS = {
+// Mutable copy — will be overwritten by app.js if localStorage has uploaded data
+var ACADEMIC_DATA = DEFAULT_ACADEMIC_DATA.slice();
+
+var UNIT_GROUPS = {
   "Part 1 RESIDENTS": ["Part 1 RESIDENTS"],
   "All Residents": ["All Residents"],
   "General Surgery I": ["General Surgery I"],
@@ -1730,7 +1734,7 @@ const UNIT_GROUPS = {
   "Paediatric Surgery II": ["Paediatric Surgery II"]
 };
 
-const ALL_COORDINATORS = [
+var ALL_COORDINATORS = [
   "Anikwe",
   "Anyimba",
   "Chukwuma",
@@ -1756,7 +1760,7 @@ const ALL_COORDINATORS = [
   "Onoh"
 ];
 
-const MONTHS = [
+var MONTHS = [
   "January", "February", "March", "April", "May", "June",
   "July", "August", "September", "October", "November", "December"
 ];

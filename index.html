@@ -35,6 +35,7 @@
     <button class="nav-tab active" data-tab="schedule">📅 Schedule</button>
     <button class="nav-tab" data-tab="unit">🏥 My Unit</button>
     <button class="nav-tab" data-tab="coordinator">🔍 Find Me</button>
+    <button class="nav-tab" data-tab="admin">🔐 Admin</button>
     <button class="nav-tab" data-tab="about">ℹ️ About</button>
   </nav>
 
@@ -209,6 +210,107 @@
       </div>
     </section>
 
+    <!-- ===== ADMIN TAB ===== -->
+    <section id="tab-admin" class="tab-content">
+      <!-- Admin Login Gate -->
+      <div id="adminLogin" class="admin-login-section">
+        <div class="admin-lock-icon">🔐</div>
+        <h3>Admin Access</h3>
+        <p>Enter the admin code to upload a new annual program.</p>
+        <div class="admin-login-form">
+          <input type="password" id="adminCode" placeholder="Enter admin code" autocomplete="off">
+          <button id="adminLoginBtn" class="admin-btn admin-btn-primary" onclick="adminAuthenticate()">Unlock</button>
+        </div>
+        <div id="adminLoginError" class="admin-error" style="display:none;">Invalid admin code. Please try again.</div>
+      </div>
+
+      <!-- Admin Panel (hidden until authenticated) -->
+      <div id="adminPanel" style="display:none;">
+        <div class="admin-header-bar">
+          <h3>📤 Program Upload</h3>
+          <button class="admin-btn admin-btn-small" onclick="adminLogout()">🔒 Lock</button>
+        </div>
+
+        <!-- Current Data Info -->
+        <div class="admin-info-card">
+          <div class="admin-info-row">
+            <span class="admin-info-label">Current Program Year</span>
+            <span class="admin-info-value" id="adminCurrentYear">—</span>
+          </div>
+          <div class="admin-info-row">
+            <span class="admin-info-label">Total Entries</span>
+            <span class="admin-info-value" id="adminCurrentCount">—</span>
+          </div>
+          <div class="admin-info-row">
+            <span class="admin-info-label">Data Source</span>
+            <span class="admin-info-value" id="adminDataSource">—</span>
+          </div>
+        </div>
+
+        <!-- Step 1: Download Template -->
+        <div class="admin-step">
+          <div class="admin-step-header">
+            <span class="admin-step-number">1</span>
+            <span>Download CSV Template</span>
+          </div>
+          <p class="admin-step-desc">Download the template, fill in the new year's program data, and save as CSV.</p>
+          <button class="admin-btn admin-btn-gold" onclick="downloadTemplate()">
+            📥 Download Template (.csv)
+          </button>
+        </div>
+
+        <!-- Step 2: Upload CSV -->
+        <div class="admin-step">
+          <div class="admin-step-header">
+            <span class="admin-step-number">2</span>
+            <span>Upload New Program</span>
+          </div>
+          <p class="admin-step-desc">Select the completed CSV file. The previous year's data will be replaced.</p>
+          <div class="admin-upload-area" id="adminDropZone">
+            <div class="admin-upload-icon">📁</div>
+            <p>Drag &amp; drop CSV file here</p>
+            <p class="admin-upload-or">— or —</p>
+            <label class="admin-btn admin-btn-primary admin-file-label">
+              Browse Files
+              <input type="file" id="adminFileInput" accept=".csv" style="display:none;" onchange="handleFileSelect(event)">
+            </label>
+          </div>
+        </div>
+
+        <!-- Upload Preview -->
+        <div id="adminPreview" style="display:none;">
+          <div class="admin-step">
+            <div class="admin-step-header">
+              <span class="admin-step-number">3</span>
+              <span>Review &amp; Confirm</span>
+            </div>
+            <div class="admin-preview-card">
+              <div id="adminPreviewStats"></div>
+              <div id="adminPreviewSample"></div>
+              <div id="adminPreviewErrors" class="admin-error" style="display:none;"></div>
+            </div>
+            <div class="admin-action-row">
+              <button class="admin-btn admin-btn-cancel" onclick="cancelUpload()">Cancel</button>
+              <button class="admin-btn admin-btn-confirm" id="adminConfirmBtn" onclick="confirmUpload()">✅ Confirm &amp; Replace</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Upload Status -->
+        <div id="adminStatus" style="display:none;"></div>
+
+        <!-- Reset to Default -->
+        <div class="admin-step admin-reset-section">
+          <div class="admin-step-header">
+            <span class="admin-step-number">⚠️</span>
+            <span>Reset to Default</span>
+          </div>
+          <p class="admin-step-desc">Discard any uploaded data and revert to the original built-in 2026 program.</p>
+          <button class="admin-btn admin-btn-danger" onclick="resetToDefault()">🔄 Reset to Built-in Data</button>
+        </div>
+      </div>
+    </section>
+
     <!-- ===== ABOUT TAB ===== -->
     <section id="tab-about" class="tab-content">
       <div class="about-section">
@@ -249,7 +351,7 @@
       </div>
 
       <div class="version-info">
-        <p>Version 1.0.0</p>
+        <p>Version 2.0.0 — Now with Admin Upload</p>
         <p style="margin-top:4px;">Dr. Ogaranya Ifeanyichukwu — For Head of Department</p>
         <p style="margin-top:8px;">
           <button id="checkUpdateBtn" style="padding:8px 16px;background:var(--primary);color:white;border:none;border-radius:8px;cursor:pointer;font-size:12px;font-weight:600;">Check for Updates</button>

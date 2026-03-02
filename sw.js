@@ -1,4 +1,4 @@
-const CACHE_NAME = 'unth-surgery-v1';
+const CACHE_NAME = 'unth-surgery-v2';
 const ASSETS = [
   './',
   './index.html',
