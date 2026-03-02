@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="description" content="Department of Surgery Academic Program 2026 - University of Nigeria Teaching Hospital, Ituku/Ozalla">
+  <meta name="theme-color" content="#006400">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="UNTH Surgery">
+  <link rel="apple-touch-icon" href="icons/icon-192x192.png">
+  <link rel="manifest" href="manifest.json">
+  <title>UNTH Surgery Academic Program 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Offline Badge -->
+  <div id="offlineBadge" class="offline-badge">OFFLINE</div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-top">
+      <img src="logo.png" alt="UNTH Logo" class="header-logo">
+      <div class="header-text">
+        <h1>Department of Surgery</h1>
+        <p>University of Nigeria Teaching Hospital, Ituku/Ozalla</p>
+      </div>
+    </div>
+    <div class="header-subtitle">ACADEMIC PROGRAM 2026</div>
+  </header>
+
+  <!-- Navigation Tabs -->
+  <nav class="nav-tabs">
+    <button class="nav-tab active" data-tab="schedule">📅 Schedule</button>
+    <button class="nav-tab" data-tab="unit">🏥 My Unit</button>
+    <button class="nav-tab" data-tab="coordinator">🔍 Find Me</button>
+    <button class="nav-tab" data-tab="about">ℹ️ About</button>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- ===== SCHEDULE TAB ===== -->
+    <section id="tab-schedule" class="tab-content active">
+      <div class="stats-banner">
+        <div class="stat-card">
+          <div class="stat-number" id="statTotal">0</div>
+          <div class="stat-label">Total</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" id="statUpcoming">0</div>
+          <div class="stat-label">Upcoming</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" id="statTypes">0</div>
+          <div class="stat-label">Types</div>
+        </div>
+      </div>
+
+      <div class="filter-section">
+        <div class="filter-row">
+          <div class="filter-group">
+            <label for="programFilter">Program Type</label>
+            <select id="programFilter">
+              <option value="all">All Programs</option>
+              <option value="Clinical Conference">Clinical Conference</option>
+              <option value="MMM">MMM/VTE Audit</option>
+              <option value="Morbidity">Morbidity/Mortality</option>
+              <option value="Surgery/Radiology">Surgery/Radiology</option>
+              <option value="Journal Club">Journal Club</option>
+              <option value="SURGERY FORUM">Surgery Forum</option>
+              <option value="Part 1 Exclusive">Part 1 Exclusive</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="monthFilter">Month</label>
+            <select id="monthFilter">
+              <option value="all">All Months</option>
+              <option value="0">January</option>
+              <option value="1">February</option>
+              <option value="2">March</option>
+              <option value="3">April</option>
+              <option value="4">May</option>
+              <option value="5">June</option>
+              <option value="6">July</option>
+              <option value="7">August</option>
+              <option value="8">September</option>
+              <option value="9">October</option>
+              <option value="10">November</option>
+              <option value="11">December</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Month Quick Scroll -->
+      <div class="month-selector">
+        <button class="month-btn" data-month="all">All</button>
+        <button class="month-btn" data-month="0">Jan</button>
+        <button class="month-btn" data-month="1">Feb</button>
+        <button class="month-btn" data-month="2">Mar</button>
+        <button class="month-btn" data-month="3">Apr</button>
+        <button class="month-btn" data-month="4">May</button>
+        <button class="month-btn" data-month="5">Jun</button>
+        <button class="month-btn" data-month="6">Jul</button>
+        <button class="month-btn" data-month="7">Aug</button>
+        <button class="month-btn" data-month="8">Sep</button>
+        <button class="month-btn" data-month="9">Oct</button>
+        <button class="month-btn" data-month="10">Nov</button>
+        <button class="month-btn" data-month="11">Dec</button>
+      </div>
+
+      <div id="programCount" class="result-count"></div>
+      <div class="program-list" id="scheduleList"></div>
+    </section>
+
+    <!-- ===== MY UNIT TAB ===== -->
+    <section id="tab-unit" class="tab-content">
+      <div class="filter-section">
+        <div class="filter-group">
+          <label for="unitSelect">Select Your Unit</label>
+          <select id="unitSelect">
+            <option value="">-- Choose your unit --</option>
+            <option value="General Surgery">General Surgery</option>
+            <option value="Neurosurgery">Neurosurgery</option>
+            <option value="Urology">Urology</option>
+            <option value="Cardiothoracic Surgery">Cardiothoracic Surgery (CTU)</option>
+            <option value="Paediatric Surgery">Paediatric Surgery</option>
+            <option value="Plastic Surgery">Plastic Surgery</option>
+            <option value="Part 1 Residents">Part 1 Residents</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="stats-banner" id="unitStats" style="display:none;">
+        <div class="stat-card">
+          <div class="stat-number" id="unitTotal">0</div>
+          <div class="stat-label">Total</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" id="unitUpcoming">0</div>
+          <div class="stat-label">Upcoming</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" id="unitNext">-</div>
+          <div class="stat-label">Next Date</div>
+        </div>
+      </div>
+
+      <div class="program-list" id="unitList">
+        <div class="no-results">
+          <div class="no-results-icon">🏥</div>
+          <h3>Select Your Unit</h3>
+          <p>Choose your surgical unit from the dropdown to view all assigned academic programs for the year.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== COORDINATOR TAB ===== -->
+    <section id="tab-coordinator" class="tab-content">
+      <div class="filter-section">
+        <div class="filter-group">
+          <label for="coordSearch">Search Coordinator Name</label>
+          <input type="text" id="coordSearch" list="coordSuggestions" placeholder="Type a name (e.g. Ezomike, Dilibe...)">
+          <datalist id="coordSuggestions"></datalist>
+        </div>
+        <div class="filter-group" style="margin-top:10px;">
+          <label for="coordSelect">Or select from list</label>
+          <select id="coordSelect">
+            <option value="">-- Select coordinator --</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="coordResults">
+        <div class="no-results">
+          <div class="no-results-icon">🔍</div>
+          <h3>Find Your Schedule</h3>
+          <p>Enter your name to see all programs you are assigned to coordinate.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT TAB ===== -->
+    <section id="tab-about" class="tab-content">
+      <div class="about-section">
+        <img src="logo.png" alt="UNTH Logo" class="logo-large">
+        <h2>Department of Surgery</h2>
+        <p>University of Nigeria Teaching Hospital<br>Ituku/Ozalla, Enugu State</p>
+        <p style="margin-top:12px;font-size:14px;font-weight:600;color:var(--primary);">Academic Program Calendar 2026</p>
+        <p style="font-size:12px;">
+          This app provides the complete departmental academic program schedule for January to December 2026.
+          View all programs, filter by unit, and find your coordinator assignments.
+        </p>
+      </div>
+
+      <div class="key-info">
+        <h3>📋 KEY</h3>
+        <div class="key-item">
+          <div class="key-badge" style="background:#1565c0;">1</div>
+          <div><strong>Part 1 Exclusive1:</strong> Seminar Presentation on a selected principles, pathology, or operative surgery topic. Holds at 7PM on Fridays; virtual.</div>
+        </div>
+        <div class="key-item">
+          <div class="key-badge" style="background:#e65100;">2</div>
+          <div><strong>Part 1 Exclusive2:</strong> An assessment activity: either MCQs, essay, picture-based test, or long case. Holds at 7:30AM on Mondays; physical/virtual.</div>
+        </div>
+        <div class="key-item">
+          <div class="key-badge" style="background:#c62828;">3</div>
+          <div><strong>MMM/VTE Audit Meeting:</strong> Morbidity/Mortality Meeting; third unit listed presents a VTE audit for all patients admitted under their care.</div>
+        </div>
+      </div>
+
+      <div class="key-info" style="margin-top:12px;">
+        <h3>🏷️ Program Types</h3>
+        <div class="key-item"><span class="program-type type-conference">Conference</span><div>Clinical Conference — Wednesday 8:30AM</div></div>
+        <div class="key-item"><span class="program-type type-mmm">MMM/VTE</span><div>Morbidity/Mortality & VTE Audit — Thursday 8:30AM</div></div>
+        <div class="key-item"><span class="program-type type-radiology">Radiology</span><div>Surgery/Radiology Meeting — Tuesday 8:00AM</div></div>
+        <div class="key-item"><span class="program-type type-journal">Journal</span><div>Journal Club — Monday (monthly, rotating specialty)</div></div>
+        <div class="key-item"><span class="program-type type-forum">Forum</span><div>Surgery Forum — Wednesday (quarterly)</div></div>
+        <div class="key-item"><span class="program-type type-exclusive">Part 1</span><div>Part 1 Exclusive — Monday/Friday (for Part 1 Residents)</div></div>
+      </div>
+
+      <div class="version-info">
+        <p>Version 1.0.0</p>
+        <p style="margin-top:4px;">Dr. Ogaranya Ifeanyichukwu — For Head of Department</p>
+        <p style="margin-top:8px;">
+          <button id="checkUpdateBtn" style="padding:8px 16px;background:var(--primary);color:white;border:none;border-radius:8px;cursor:pointer;font-size:12px;font-weight:600;">Check for Updates</button>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Install Banner -->
+  <div id="installBanner" class="install-banner">
+    <div class="install-banner-text">
+      <h4>Install UNTH Surgery App</h4>
+      <p>Add to home screen for quick access &amp; offline use</p>
+    </div>
+    <button class="install-btn" id="installBtn">Install</button>
+    <button class="install-dismiss" id="installDismiss">&times;</button>
+  </div>
+
+  <!-- Update Banner -->
+  <div id="updateBanner" class="update-banner">🔄 Update available — Tap to refresh</div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

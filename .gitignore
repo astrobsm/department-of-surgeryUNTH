@@ -1,0 +1,23 @@
+# Python
+*.pyc
+__pycache__/
+.venv/
+.mypy_cache/
+
+# Build/utility scripts (not needed in deployment)
+parse_pdf.py
+clean_data.py
+generate_icons.py
+generate_icons_from_logo.py
+make_icons.py
+raw_text.txt
+academic_data.json
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+*.swp
+*.swo
